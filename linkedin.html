@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sign in</title>
+<link rel="stylesheet" href="linkedin.css">
+
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">Linked<span class="logo-box">in</span></div>
+  </header>
+
+  <main class="container">
+    <div class="signin-card">
+      <h1>Sign in</h1>
+      <p class="subtitle">Stay updated on your professional world.</p>
+
+      <form id="signinForm">
+        <div class="input-group">
+          <input type="text" id="email" placeholder="Email or phone" required>
+        </div>
+
+        <div class="input-group password-group">
+          <input type="password" id="password" placeholder="Password" required>
+          <span class="show-toggle" id="toggleBtn">Show</span>
+        </div>
+
+        <a href="#" class="forgot-link">Forgot password?</a>
+
+        <button type="submit" class="signin-btn">Sign in</button>
+      </form>
+
+      <div class="divider"><span>or</span></div>
+
+      <p class="terms">
+        By clicking Continue, you agree to LinkedIn's
+        <a href="#">User Agreement</a>, <a href="#">Privacy Policy</a>, and <a href="#">Cookie Policy</a>.
+      </p>
+
+      <button class="social-btn google-btn">
+        <svg class="g-icon" viewBox="0 0 18 18" width="18" height="18">
+          <path fill="#4285F4" d="M17.64 9.2c0-.64-.06-1.25-.16-1.84H9v3.48h4.84a4.14 4.14 0 0 1-1.8 2.72v2.26h2.92c1.7-1.57 2.68-3.88 2.68-6.62z"/>
+          <path fill="#34A853" d="M9 18c2.43 0 4.47-.8 5.96-2.18l-2.92-2.26c-.81.55-1.85.87-3.04.87-2.34 0-4.32-1.58-5.03-3.7H.96v2.33A9 9 0 0 0 9 18z"/>
+          <path fill="#FBBC05" d="M3.97 10.73A5.41 5.41 0 0 1 3.68 9c0-.6.1-1.19.29-1.73V4.94H.96A9 9 0 0 0 0 9c0 1.45.35 2.83.96 4.06l3.01-2.33z"/>
+          <path fill="#EA4335" d="M9 3.58c1.32 0 2.5.45 3.44 1.35l2.58-2.58C13.46.89 11.43 0 9 0A9 9 0 0 0 .96 4.94l3.01 2.33C4.68 5.16 6.66 3.58 9 3.58z"/>
+        </svg>
+        Continue with Google
+      </button>
+
+      <button class="social-btn apple-btn" id="appleBtn">
+        <svg class="apple-icon" viewBox="0 0 384 512" width="18" height="18">
+          <path fill="#000" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141 0 184.8 0 273.5c0 26.2 4.8 53.3 14.4 81.2 12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-57.7-90-57.7-91.9zM254.4 84.5c26.9-32 24.5-61.2 23.7-71.7-23.8 1.4-51.3 16.4-67 35-17.4 19.6-27.6 43.9-25.4 70.6 25.2 2 48.1-10.7 68.7-33.9z"/>
+        </svg>
+        Sign in with Apple
+      </button>
+    </div>
+  </main>
+
+<script src="linkedin.js"></script>
+
+ <center> <p class="join">New to LinkedIn? <a href="#">Join now</a></p></center>
+
+</body>
+</html>
